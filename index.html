@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vivin D | Portfolio</title>
+<style>
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:#05070f;color:#e2e8f0;font-family:Segoe UI,system-ui,sans-serif;line-height:1.6}
+canvas{position:fixed;inset:0;z-index:-1}
+#gate{position:fixed;inset:0;background:#05070f;z-index:9;display:grid;place-content:center;text-align:center;padding:20px;transition:.8s}
+#gate.off{opacity:0;visibility:hidden}
+button,.btn{background:none;border:2px solid #00f5ff;color:#00f5ff;padding:12px 28px;border-radius:40px;font:600 16px inherit;cursor:pointer;text-decoration:none;display:inline-block;margin:6px}
+button:hover,.btn:hover{background:#00f5ff;color:#05070f;box-shadow:0 0 30px #00f5ff}
+nav{position:sticky;top:0;background:#05070fdd;text-align:center;padding:12px;z-index:2}
+nav a{color:#94a3b8;margin:0 10px;text-decoration:none}
+section{max-width:900px;margin:auto;padding:70px 20px;opacity:0;transform:translateY(40px);transition:.8s}
+section.in{opacity:1;transform:none}
+h1{font-size:clamp(48px,12vw,110px);background:linear-gradient(90deg,#00f5ff,#a855f7,#00f5ff);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:g 4s linear infinite}
+@keyframes g{to{background-position:200%}}
+h2{color:#00f5ff;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:#0d1326cc;border:1px solid #1e293b;border-radius:16px;padding:22px;transition:transform .15s,border-color .3s}
+.card:hover{border-color:#a855f7}
+.tag{display:inline-block;border:1px solid #334155;border-radius:20px;padding:4px 14px;margin:4px}
+#game{position:relative;height:220px;overflow:hidden}
+#bug{position:absolute;border:0;padding:0;font-size:36px;left:45%;top:45%;transition:.3s}
+#bug:hover{background:none;box-shadow:none}
+.center{text-align:center}
+</style></head><body>
+<div id="gate"><h2>&gt; Visitor detected</h2><p>Run the test suite to open my profile.</p><div><button id="run">▶ Run tests</button></div><pre id="log"></pre></div>
+<canvas id="bg"></canvas>
+<nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#play">Play</a><a href="#contact">Contact</a></nav>
+
+<section class="center"><h1>VIVIN D</h1><p id="type" style="font-size:20px;min-height:32px"></p><a class="btn" href="#projects">See my work</a></section>
+
+<section id="about"><h2>About</h2><p>I am a final-year B.Tech Information Technology student at Karpagam College of Engineering, Coimbatore. I focus on software testing, with a working knowledge of networking and databases. During my diploma I served as Treasurer, managing budgets and coordinating events. I am open to QA and IT internships and roles.</p></section>
+
+<section id="skills"><h2>Skills</h2><div class="grid">
+<div class="card"><h3>Testing</h3><p>SDLC, STLC, Manual, Functional, Regression, Test Case Design, Bug Tracking</p></div>
+<div class="card"><h3>Programming</h3><p>Python, Java, SQL, HTML5, Selenium, Regex</p></div>
+<div class="card"><h3>Tools</h3><p>Oracle, MySQL, VS Code, Android Studio, Cisco Packet Tracer</p></div>
+<div class="card"><h3>Networking</h3><p>IP Addressing, Subnetting, Routing &amp; Switching, VLANs</p></div>
+<div class="card"><h3>Soft skills</h3><p>Attention to detail, analytical thinking, teamwork, communication, time management</p></div>
+</div></section>
+
+<section id="projects"><h2>Projects</h2><div class="grid">
+<div class="card"><h3>🔐 Haptic PIN Android Auth</h3><p><i>Aug – Dec 2025 · Published in IJCRT</i></p><p>PIN input with randomized haptic feedback to prevent shoulder-surfing. Tested OTP registration and login flows, including edge cases, with SQLite storage.</p></div>
+<div class="card"><h3>🐞 E-Commerce Test Suite</h3><p><i>Jun – Jul 2026</i></p><p>Test case sheets for functional and UI flows, bug reports with severity and reproduction steps, and regex validation of email, phone and PAN/ID fields.</p></div>
+</div></section>
+
+<section id="journey"><h2>Journey</h2>
+<div class="card"><b>Education</b><p>B.Tech IT, Karpagam College of Engineering (2027), CGPA 7.64<br>Diploma IT, PSG Polytechnic College (2024), 78.2%</p></div><br>
+<div class="card"><b>Training</b><p>Manual Testing &amp; QA Fundamentals (Jun – Sep 2026)<br>Networking Fundamentals (Dec 2025 – Apr 2026)</p></div><br>
+<div class="card"><b>Certifications</b><p>CCNA: Introduction to Networks (Feb 2026)<br>CCNA: Switching, Routing, and Wireless Essentials (Feb 2026)<br>CCNA: Enterprise Networking, Security, and Automation (Feb 2026)<br>Digital Skills Readiness Program (Nov 2026)</p></div></section>
+
+<section id="play" class="center"><h2>Catch the bug</h2><p>Bugs caught: <b id="score">0</b></p><div id="game" class="card"><button id="bug" aria-label="Catch bug">🐞</button></div></section>
+
+<section id="contact" class="center"><h2>Let’s connect</h2>
+<a class="btn" href="mailto:vivind226@gmail.com">Email</a><a class="btn" href="https://linkedin.com/in/vivin-d-323b1127a">LinkedIn</a><a class="btn" href="https://github.com/Yajnas226">GitHub</a></section>
+
+<script>
+const $=id=>document.getElementById(id);
+$('run').onclick=()=>{
+  $('run').disabled=true;
+  const steps=['✓ Loading profile','✓ Loading projects','✓ All tests passed'];
+  steps.forEach((s,i)=>setTimeout(()=>$('log').textContent+=s+'\n',500*(i+1)));
+  setTimeout(()=>$('gate').classList.add('off'),2300);
+};
+const words=['Software Testing','Test Case Design','Networking','Python · Java · SQL'];
+let w=0,c=0,dir=1;
+(function type(){
+  c+=dir;$('type').textContent=words[w].slice(0,c)+'|';
+  let wait=dir>0?80:40;
+  if(c===words[w].length){dir=-1;wait=1200}
+  else if(c===0){dir=1;w=(w+1)%words.length}
+  setTimeout(type,wait);
+})();
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.05});
+document.querySelectorAll('section').forEach(s=>io.observe(s));
+document.querySelectorAll('.grid .card').forEach(el=>{
+  el.onmousemove=e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`perspective(600px) rotateY(${x*12}deg) rotateX(${-y*12}deg)`};
+  el.onmouseleave=()=>el.style.transform='';
+});
+let n=0;
+$('bug').onclick=()=>{$('score').textContent=++n;$('bug').style.left=Math.random()*85+'%';$('bug').style.top=Math.random()*70+'%'};
+const cv=$('bg'),x=cv.getContext('2d'),m={x:-999,y:-999};
+let P=[];
+function size(){cv.width=innerWidth;cv.height=innerHeight;P=Array.from({length:Math.min(90,innerWidth/14)},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,a:Math.random()-.5,b:Math.random()-.5}))}
+addEventListener('resize',size);
+addEventListener('pointermove',e=>{m.x=e.clientX;m.y=e.clientY});
+size();
+(function draw(){
+  x.clearRect(0,0,cv.width,cv.height);
+  P.forEach((p,i)=>{
+    p.x=(p.x+p.a+cv.width)%cv.width;p.y=(p.y+p.b+cv.height)%cv.height;
+    x.fillStyle='#00f5ff';x.fillRect(p.x,p.y,2,2);
+    [...P.slice(i+1),m].forEach(q=>{const d=Math.hypot(p.x-q.x,p.y-q.y);if(d<120){x.strokeStyle=`rgba(168,85,247,${1-d/120})`;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}});
+  });
+  requestAnimationFrame(draw);
+})();
+</script>
+</body></html>
