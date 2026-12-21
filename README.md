@@ -29,7 +29,7 @@
 ## ⚡ System Profile
 
 ```python
-class VivinD:
+class Vivin D:
     def __init__(self):
         self.role       = "Software QA Engineer & IT Undergrad"
         self.education  = "B.Tech IT @ Karpagam College of Engineering (2027) | CGPA: 7.64"
