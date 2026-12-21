@@ -70,7 +70,19 @@ credentials/
 ## 📊 GitHub Activity
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/Yajnas226/Yajnas226/output/snake.svg" alt="Contribution snake"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yajnas226/Yajnas226/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yajnas226/Yajnas226/output/github-snake.svg" />
+  <img alt="Contribution snake" width="100%" src="https://raw.githubusercontent.com/Yajnas226/Yajnas226/output/github-snake-dark.svg" />
+</picture>
+
+<br/><br/>
+
 <img src="https://streak-stats.demolab.com?user=Yajnas226&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+<br/><br/>
+
 <img width="100%" src="./footer.svg" alt="Thanks for visiting"/>
+
 </div>
