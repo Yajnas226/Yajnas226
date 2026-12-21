@@ -70,7 +70,7 @@ credentials/
 ## 📊 GitHub Activity
 
 <div align="center">
+<img width="100%" src="https://raw.githubusercontent.com/Yajnas226/Yajnas226/output/snake.svg" alt="Contribution snake"/>
 <img src="https://streak-stats.demolab.com?user=Yajnas226&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yajnas226&theme=tokyonight" alt="Contribution summary"/>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5ff,50:4c1d95,100:02040a&height=120&section=footer" alt=""/>
+<img width="100%" src="./footer.svg" alt="Thanks for visiting"/>
 </div>
