@@ -1,5 +1,5 @@
 <div align="center">
-<a href="https://yajnas226.github.io/Yajnas226/"><img src="./signal.svg?v=42aad01" width="100%" alt="Vivin D · Software testing and networking · Open to QA and IT roles" /></a>
+<a href="https://yajnas226.github.io/Yajnas226/"><img src="https://raw.githubusercontent.com/Yajnas226/Yajnas226/42aad0180c99dd57e2f2fc67336fb2e3a1807cb0/signal.svg" width="100%" alt="Vivin D · Software testing and networking · Open to QA and IT roles" /></a>
 <br/><br/>
 <a href="https://yajnas226.github.io/Yajnas226/"><img src="https://img.shields.io/badge/▶_ENTER_INTERACTIVE_PORTFOLIO-00f5ff?style=for-the-badge&labelColor=05070f" alt="Enter interactive portfolio" /></a>
 <a href="https://www.linkedin.com/in/vivin-d-323b1127a/"><img src="https://img.shields.io/badge/LinkedIn-263965?style=for-the-badge" alt="LinkedIn" /></a>
