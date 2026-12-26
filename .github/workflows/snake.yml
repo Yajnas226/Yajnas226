@@ -47,12 +47,12 @@ jobs:
               p.write_text(s.replace('</svg>', '<g filter="url(#halo)">'+tail+'</g>'+head+'</svg>'))
           Path('dist/neon-dragon.svg').write_text(p.read_text())
           mono = p.read_text().replace('#152643','#262626').replace('#ffd460','#ffffff').replace('#6444c9','#717171').replace('#a477ff','#aaaaaa').replace('#ff64be','#dddddd')
-          def silver(match):
+          def amber(match):
               v = match.group()[1:]
               level = max(int(v[i:i+2],16) for i in (0,2,4))
               if v in ('060e22','170e30','062338'): level = 12
-              return '#' + format(level,'02x') * 3
-          Path('dist/mono-snake.svg').write_text(re.sub(r'#[a-fA-F0-9]{6}\b', silver, mono))
+              return next(c for limit,c in [(20,'#100b09'),(55,'#40251c'),(125,'#93451c'),(180,'#d87d26'),(225,'#ffb74d'),(255,'#ffe1a3')] if level<=limit)
+          Path('dist/mono-snake.svg').write_text(re.sub(r'#[a-fA-F0-9]{6}\b', amber, mono))
           PY
 
       - name: Push snake SVGs to the output branch
