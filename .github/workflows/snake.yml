@@ -77,16 +77,47 @@ jobs:
           for j,col in enumerate(['#bd5825','#913815','#632515','#361712','#1c0e0a']):
               pts=' '.join(f'{i},{93+j*14+15*math.sin(i/89+j*2)+8*math.sin(i/50+j):.1f}' for i in range(0,961,4))
               add(f'<polygon points="{pts} 960,312 0,312" fill="{col}" stroke="#eb9848" stroke-width=".7"/>')
-          for c,x,y in cells:
-              add(f'<rect x="{35+17*(int(x)//16)}" y="{155+17*(int(y)//16)}" width="13" height="13" rx="2" fill="{colors[int(levels.get(c,0))]}"/>')
+          grid=[(41.5+17*(int(x)//16),161.5+17*(int(y)//16),int(levels.get(c,0))) for c,x,y in cells]
+          targets=sorted(((x,y) for x,y,v in grid if v),key=lambda q:(q[0],q[1] if int(q[0]/17)%2 else -q[1]))
+          path=[(45,211)]
+          lengths=[0.0]
+          hits={}
+          def visit(x,y):
+              u,v=path[-1]
+              dist=math.hypot(x-u,y-v)
+              if dist<.01:return
+              n=max(1,math.ceil(dist/18))
+              for i in range(1,n+1):
+                  f=i/n
+                  a1=u+(x-u)*f
+                  b1=v+(y-v)*f+min(33,dist*.1)*math.sin(math.pi*f)*math.sin((a1-45)/57)
+                  lengths.append(lengths[-1]+math.dist(path[-1],(a1,b1)))
+                  path.append((a1,b1))
+          for x,y in targets:
+              visit(x,y)
+              hits[x,y]=lengths[-1]
+          if not targets:visit(915,211)
+          visit(880,249)
+          visit(75,241)
+          visit(45,211)
+          total=lengths[-1]
+          duration=max(8,total/245)
+          points=';'.join(f'{x:.2f} {y:.2f}' for x,y in path)
+          times=';'.join(f'{v/total:.7f}' for v in lengths)
+          for x,y,v in grid:
+              add(f'<rect x="{x-6.5}" y="{y-6.5}" width="13" height="13" rx="2" fill="{colors[0]}"/>')
+              if v:
+                  t=hits[x,y]/total
+                  add(f'<rect x="{x-6.5}" y="{y-6.5}" width="13" height="13" rx="2" fill="{colors[v]}"><animate attributeName="opacity" values="1;0;0" keyTimes="0;{t:.7f};1" calcMode="discrete" dur="{duration}s" repeatCount="indefinite"/></rect>')
+                  add(f'<circle cx="{x}" cy="{y}" r="5" stroke="#ffedab" stroke-width="2" fill="none" opacity="0"><animate attributeName="r" values="5;38" begin="{t*duration}s;hit{len(a)}.end+{duration-.4}s" id="hit{len(a)}" dur=".4s"/><animate attributeName="opacity" values="1;0" begin="hit{len(a)}.begin" dur=".4s"/></circle>')
           add('<text x="35" y="294" font-size="12" font-family="monospace" letter-spacing="2" fill="#ffcd85">CONTRIBUTIONS</text>')
           for i,c in enumerate(colors):add(f'<rect x="{855+14*i}" y="284" width="11" height="11" fill="{c}"/>')
           for i in range(85):
               add(f'<path d="M0 {random.randrange(15,268)}h{random.randrange(1,6)}" stroke="#ffd07c" opacity=".68"><animateTransform attributeName="transform" type="translate" from="-6 0" to="966 -12" begin="-{random.random()*12:.2f}s" dur="{random.randrange(5,14)}s" repeatCount="indefinite"/></path>')
-          points=';'.join(f'{480-391*math.cos(i*math.pi/90):.2f} {211+39*math.sin(i*math.pi/30):.2f}' for i in range(181))
+          
           for i in range(48,-1,-1):
               r=3+16*(1-i/49)**.75
-              add(f'<g><animateTransform attributeName="transform" type="translate" values="{points}" dur="8s" begin="{-3.33+i*.019:.3f}s" repeatCount="indefinite"/><circle cy="3" r="{r+2}" fill="#150906"/><circle r="{r}" fill="url(#shell)" stroke="#ffb44e" stroke-width="1.2"/>')
+              add(f'<g><animateTransform attributeName="transform" type="translate" values="{points}" keyTimes="{times}" dur="{duration}s" begin="{-duration+i*6*duration/total:.7f}s" repeatCount="indefinite"/><circle cy="3" r="{r+2}" fill="#150906"/><circle r="{r}" fill="url(#shell)" stroke="#ffb44e" stroke-width="1.2"/>')
               if i==0:
                   for j,col in enumerate(['#ffba54','#843616','#e38026','#4d1909','#100604']):add(f'<circle r="{27-2*j}" fill="{col}"/>')
                   add('<g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>')
