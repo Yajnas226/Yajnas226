@@ -55,6 +55,54 @@ jobs:
           Path('dist/mono-snake.svg').write_text(re.sub(r'#[a-fA-F0-9]{6}\b', amber, mono))
           PY
 
+      - name: Render desert activity from contribution cells
+        run: |
+          python3 - <<'PY'
+          import math, random, re
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+          random.seed(226)
+          s=Path('dist/github-snake-dark.svg').read_text()
+          levels=dict(re.findall(r'\.c\.(c\d+)\{fill:var\(--c(\d)\)',s))
+          cells=re.findall(r'<rect class="c(?: (c\d+))?" x="(\d+)" y="(\d+)"',s)
+          assert len(cells)>300 and all(not c or c in levels for c,x,y in cells)
+          colors=['#46261a','#99501e','#d67a29','#ffb443','#ffe19a']
+          a=['''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310"><title>Vivin D · GitHub activity</title><defs>
+          <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#381511"/><stop offset=".46" stop-color="#ff963b"/><stop offset="1" stop-color="#210f0b"/></linearGradient>
+          <radialGradient id="glow"><stop stop-color="#ffce6a"/><stop offset="1" stop-color="#ffa543" stop-opacity="0"/></radialGradient>
+          <linearGradient id="shell" x2="0" y2="1"><stop stop-color="#ffdc7c"/><stop offset=".24" stop-color="#d87a23"/><stop offset=".6" stop-color="#76310e"/><stop offset="1" stop-color="#210e06"/></linearGradient></defs>
+          <rect width="960" height="310" fill="url(#sky)"/><circle cx="747" cy="87" r="180" fill="url(#glow)"/><circle cx="747" cy="87" r="65" fill="#ffe39d"/>
+          <g fill="#ffdda1" font-family="monospace" letter-spacing="3"><text x="34" y="32" font-size="13">VIVIN D  /  YAJNAS226</text><text x="32" y="77" font-size="34" fill="#fff0c9" font-weight="bold">GITHUB ACTIVITY</text></g>''']
+          add=a.append
+          for j,col in enumerate(['#bd5825','#913815','#632515','#361712','#1c0e0a']):
+              pts=' '.join(f'{i},{93+j*14+15*math.sin(i/89+j*2)+8*math.sin(i/50+j):.1f}' for i in range(0,961,4))
+              add(f'<polygon points="{pts} 960,312 0,312" fill="{col}" stroke="#eb9848" stroke-width=".7"/>')
+          for c,x,y in cells:
+              add(f'<rect x="{35+17*(int(x)//16)}" y="{155+17*(int(y)//16)}" width="13" height="13" rx="2" fill="{colors[int(levels.get(c,0))]}"/>')
+          add('<text x="35" y="294" font-size="12" font-family="monospace" letter-spacing="2" fill="#ffcd85">CONTRIBUTIONS</text>')
+          for i,c in enumerate(colors):add(f'<rect x="{855+14*i}" y="284" width="11" height="11" fill="{c}"/>')
+          for i in range(85):
+              add(f'<path d="M0 {random.randrange(15,268)}h{random.randrange(1,6)}" stroke="#ffd07c" opacity=".68"><animateTransform attributeName="transform" type="translate" from="-6 0" to="966 -12" begin="-{random.random()*12:.2f}s" dur="{random.randrange(5,14)}s" repeatCount="indefinite"/></path>')
+          points=';'.join(f'{480-391*math.cos(i*math.pi/90):.2f} {211+39*math.sin(i*math.pi/30):.2f}' for i in range(181))
+          for i in range(48,-1,-1):
+              r=3+16*(1-i/49)**.75
+              add(f'<g><animateTransform attributeName="transform" type="translate" values="{points}" dur="8s" begin="{-3.33+i*.019:.3f}s" repeatCount="indefinite"/><circle cy="3" r="{r+2}" fill="#150906"/><circle r="{r}" fill="url(#shell)" stroke="#ffb44e" stroke-width="1.2"/>')
+              if i==0:
+                  for j,col in enumerate(['#ffba54','#843616','#e38026','#4d1909','#100604']):add(f'<circle r="{27-2*j}" fill="{col}"/>')
+                  add('<g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>')
+                  for j in range(48):add(f'<path transform="rotate({j*7.5})" d="M-1 -21H1L1 -{9+j%5}Z" fill="{["#ffdf8f","#c8712b"][j%2]}"/>')
+                  add('</g>')
+                  for j in range(42):
+                      q=j*2.4
+                      add(f'<circle r="{1+j%3*.5}" fill="#ffb64d"><animateTransform attributeName="transform" type="translate" from="{25*math.cos(q)} {25*math.sin(q)}" to="{68*math.cos(q)} {48*math.sin(q)}" dur=".82s" begin="-{j*.019}s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur=".82s" begin="-{j*.019}s" repeatCount="indefinite"/></circle>')
+              add('</g>')
+          add('</svg>')
+          svg=''.join(a)
+          ET.fromstring(svg)
+          Path('dist/mono-snake.svg').write_text(svg)
+          Path('dist/desert-activity.svg').write_text(svg)
+          PY
+
       - name: Push snake SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
