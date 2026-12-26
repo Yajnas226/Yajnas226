@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="295" viewBox="0 0 1000 295"><title>Vivin D — Software Testing and Networking</title>
+<defs><linearGradient id="metal" x2="0" y2="1"><stop stop-color="#aaa"/><stop offset=".17" stop-color="white"/><stop offset=".49" stop-color="#eee"/><stop offset=".51" stop-color="#888"/><stop offset="1" stop-color="#fff"/></linearGradient><linearGradient id="flash" gradientUnits="userSpaceOnUse" x1="-115" x2="0" y1="0" y2="42"><stop stop-color="white" stop-opacity="0"/><stop offset=".52" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" values="-60 0;750 0;750 0" keyTimes="0;.54;1" dur="4.8s" repeatCount="indefinite"/></linearGradient>
+<path id="name" fill-rule="evenodd" d="M0 0H30L54 62 41 91Z M46 96L88 0H115L72 96Z M122 13L135 0H149V83L136 96H122Z M156 0H186L210 62 197 91Z M202 96L244 0H271L228 96Z M278 13L291 0H305V83L292 96H278Z M322 96V0H347L401 55V0H426V96H402L347 40V96Z M471 0H523C598 0 598 96 523 96H471V36H498V74H523C562 74 562 22 523 22H471Z"/>
+<path id="ring" d="M-94 0C-94 -61 -47 -68 0 -48S94 -61 94 0 47 68 0 48 -94 61 -94 0Z"/><path id="spark" d="M-24 0L-2 -2 0 -15 2 -2 24 0 2 2 0 15 -2 2Z"/></defs>
+<rect x="1" y="1" width="998" height="293" rx="17" fill="#0e0e0e" stroke="#393939"/>
+<circle cx="550" cy="14" r=".8" fill="#888"/>
+<circle cx="629" cy="55" r=".8" fill="#888"/>
+<circle cx="708" cy="96" r=".8" fill="#888"/>
+<circle cx="787" cy="137" r=".8" fill="#888"/>
+<circle cx="866" cy="178" r=".8" fill="#888"/>
+<circle cx="945" cy="219" r=".8" fill="#888"/>
+<circle cx="587" cy="260" r=".8" fill="#888"/>
+<circle cx="666" cy="34" r=".8" fill="#888"/>
+<circle cx="745" cy="75" r=".8" fill="#888"/>
+<circle cx="824" cy="116" r=".8" fill="#888"/>
+<circle cx="903" cy="157" r=".8" fill="#888"/>
+<circle cx="982" cy="198" r=".8" fill="#888"/>
+<circle cx="624" cy="239" r=".8" fill="#888"/>
+<circle cx="703" cy="280" r=".8" fill="#888"/>
+<circle cx="782" cy="54" r=".8" fill="#888"/>
+<circle cx="861" cy="95" r=".8" fill="#888"/>
+<circle cx="940" cy="136" r=".8" fill="#888"/>
+<circle cx="582" cy="177" r=".8" fill="#888"/>
+<circle cx="661" cy="218" r=".8" fill="#888"/>
+<circle cx="740" cy="259" r=".8" fill="#888"/>
+<circle cx="819" cy="33" r=".8" fill="#888"/>
+<circle cx="898" cy="74" r=".8" fill="#888"/>
+<circle cx="977" cy="115" r=".8" fill="#888"/>
+<circle cx="619" cy="156" r=".8" fill="#888"/>
+<circle cx="698" cy="197" r=".8" fill="#888"/>
+<circle cx="777" cy="238" r=".8" fill="#888"/>
+<circle cx="856" cy="279" r=".8" fill="#888"/>
+<circle cx="935" cy="53" r=".8" fill="#888"/>
+<circle cx="577" cy="94" r=".8" fill="#888"/>
+<circle cx="656" cy="135" r=".8" fill="#888"/>
+<circle cx="735" cy="176" r=".8" fill="#888"/>
+<circle cx="814" cy="217" r=".8" fill="#888"/>
+<circle cx="893" cy="258" r=".8" fill="#888"/>
+<circle cx="972" cy="32" r=".8" fill="#888"/>
+<circle cx="614" cy="73" r=".8" fill="#888"/>
+<circle cx="693" cy="114" r=".8" fill="#888"/>
+<circle cx="772" cy="155" r=".8" fill="#888"/>
+<circle cx="851" cy="196" r=".8" fill="#888"/>
+<circle cx="930" cy="237" r=".8" fill="#888"/>
+<circle cx="572" cy="278" r=".8" fill="#888"/>
+<circle cx="651" cy="52" r=".8" fill="#888"/>
+<circle cx="730" cy="93" r=".8" fill="#888"/>
+<circle cx="809" cy="134" r=".8" fill="#888"/>
+<circle cx="888" cy="175" r=".8" fill="#888"/>
+<circle cx="967" cy="216" r=".8" fill="#888"/>
+<circle cx="609" cy="257" r=".8" fill="#888"/>
+<circle cx="688" cy="31" r=".8" fill="#888"/>
+<circle cx="767" cy="72" r=".8" fill="#888"/>
+<circle cx="846" cy="113" r=".8" fill="#888"/>
+<circle cx="925" cy="154" r=".8" fill="#888"/>
+<circle cx="567" cy="195" r=".8" fill="#888"/>
+<circle cx="646" cy="236" r=".8" fill="#888"/>
+<circle cx="725" cy="277" r=".8" fill="#888"/>
+<circle cx="804" cy="51" r=".8" fill="#888"/>
+<circle cx="883" cy="92" r=".8" fill="#888"/>
+<circle cx="962" cy="133" r=".8" fill="#888"/>
+<circle cx="604" cy="174" r=".8" fill="#888"/>
+<circle cx="683" cy="215" r=".8" fill="#888"/>
+<circle cx="762" cy="256" r=".8" fill="#888"/>
+<circle cx="841" cy="30" r=".8" fill="#888"/>
+<circle cx="920" cy="71" r=".8" fill="#888"/>
+<circle cx="562" cy="112" r=".8" fill="#888"/>
+<circle cx="641" cy="153" r=".8" fill="#888"/>
+<circle cx="720" cy="194" r=".8" fill="#888"/>
+<circle cx="799" cy="235" r=".8" fill="#888"/>
+<circle cx="878" cy="276" r=".8" fill="#888"/>
+<circle cx="957" cy="50" r=".8" fill="#888"/>
+<circle cx="599" cy="91" r=".8" fill="#888"/>
+<circle cx="678" cy="132" r=".8" fill="#888"/>
+<circle cx="757" cy="173" r=".8" fill="#888"/>
+<circle cx="836" cy="214" r=".8" fill="#888"/>
+<circle cx="915" cy="255" r=".8" fill="#888"/>
+<circle cx="557" cy="29" r=".8" fill="#888"/>
+<circle cx="636" cy="70" r=".8" fill="#888"/>
+<circle cx="715" cy="111" r=".8" fill="#888"/>
+<circle cx="794" cy="152" r=".8" fill="#888"/>
+<circle cx="873" cy="193" r=".8" fill="#888"/>
+<circle cx="952" cy="234" r=".8" fill="#888"/>
+<circle cx="594" cy="275" r=".8" fill="#888"/>
+<circle cx="673" cy="49" r=".8" fill="#888"/>
+<circle cx="752" cy="90" r=".8" fill="#888"/>
+<circle cx="831" cy="131" r=".8" fill="#888"/>
+<circle cx="910" cy="172" r=".8" fill="#888"/>
+<circle cx="552" cy="213" r=".8" fill="#888"/>
+<circle cx="631" cy="254" r=".8" fill="#888"/>
+<circle cx="710" cy="28" r=".8" fill="#888"/>
+<circle cx="789" cy="69" r=".8" fill="#888"/>
+<circle cx="868" cy="110" r=".8" fill="#888"/>
+<circle cx="947" cy="151" r=".8" fill="#888"/>
+<circle cx="589" cy="192" r=".8" fill="#888"/>
+<circle cx="668" cy="233" r=".8" fill="#888"/>
+<circle cx="747" cy="274" r=".8" fill="#888"/>
+<circle cx="826" cy="48" r=".8" fill="#888"/>
+<circle cx="905" cy="89" r=".8" fill="#888"/>
+<circle cx="984" cy="130" r=".8" fill="#888"/>
+<g fill="white" font-family="monospace"><circle cx="48" cy="49" r="5"><animate attributeName="opacity" values="1;.3;1" dur="3s" repeatCount="indefinite"/></circle><text x="68" y="55" font-size="18" letter-spacing="2">OPEN TO QA &amp; IT ROLES</text><text x="43" y="251" font-size="24" fill="#ddd">Software Testing  /  Networking</text>
+<g transform="translate(51 94) skewX(-5)"><use href="#name" y="3" fill="#555"/><use href="#name" fill="url(#metal)"/><use href="#name" fill="url(#flash)"/><use href="#spark" transform="translate(401 0)"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.31;.35;.4;1" dur="4.8s" repeatCount="indefinite"/></use></g>
+<g transform="translate(809 147)"><g fill="none" stroke="white" stroke-width=".8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="32s" repeatCount="indefinite"/>
+<use href="#ring" transform="rotate(0) scale(1.040 1)" opacity="0.86"/>
+<use href="#ring" transform="rotate(2.8125) scale(1.087 1)" opacity="0.84"/>
+<use href="#ring" transform="rotate(5.625) scale(1.132 1)" opacity="0.80"/>
+<use href="#ring" transform="rotate(8.4375) scale(1.173 1)" opacity="0.73"/>
+<use href="#ring" transform="rotate(11.25) scale(1.210 1)" opacity="0.64"/>
+<use href="#ring" transform="rotate(14.0625) scale(1.240 1)" opacity="0.54"/>
+<use href="#ring" transform="rotate(16.875) scale(1.262 1)" opacity="0.44"/>
+<use href="#ring" transform="rotate(19.6875) scale(1.275 1)" opacity="0.34"/>
+<use href="#ring" transform="rotate(22.5) scale(1.280 1)" opacity="0.25"/>
+<use href="#ring" transform="rotate(25.3125) scale(1.275 1)" opacity="0.19"/>
+<use href="#ring" transform="rotate(28.125) scale(1.262 1)" opacity="0.15"/>
+<use href="#ring" transform="rotate(30.9375) scale(1.240 1)" opacity="0.14"/>
+<use href="#ring" transform="rotate(33.75) scale(1.210 1)" opacity="0.16"/>
+<use href="#ring" transform="rotate(36.5625) scale(1.173 1)" opacity="0.21"/>
+<use href="#ring" transform="rotate(39.375) scale(1.132 1)" opacity="0.28"/>
+<use href="#ring" transform="rotate(42.1875) scale(1.087 1)" opacity="0.37"/>
+<use href="#ring" transform="rotate(45) scale(1.040 1)" opacity="0.47"/>
+<use href="#ring" transform="rotate(47.8125) scale(0.993 1)" opacity="0.58"/>
+<use href="#ring" transform="rotate(50.625) scale(0.948 1)" opacity="0.67"/>
+<use href="#ring" transform="rotate(53.4375) scale(0.907 1)" opacity="0.76"/>
+<use href="#ring" transform="rotate(56.25) scale(0.870 1)" opacity="0.82"/>
+<use href="#ring" transform="rotate(59.0625) scale(0.840 1)" opacity="0.85"/>
+<use href="#ring" transform="rotate(61.875) scale(0.818 1)" opacity="0.86"/>
+<use href="#ring" transform="rotate(64.6875) scale(0.805 1)" opacity="0.83"/>
+<use href="#ring" transform="rotate(67.5) scale(0.800 1)" opacity="0.78"/>
+<use href="#ring" transform="rotate(70.3125) scale(0.805 1)" opacity="0.70"/>
+<use href="#ring" transform="rotate(73.125) scale(0.818 1)" opacity="0.61"/>
+<use href="#ring" transform="rotate(75.9375) scale(0.840 1)" opacity="0.51"/>
+<use href="#ring" transform="rotate(78.75) scale(0.870 1)" opacity="0.41"/>
+<use href="#ring" transform="rotate(81.5625) scale(0.907 1)" opacity="0.31"/>
+<use href="#ring" transform="rotate(84.375) scale(0.948 1)" opacity="0.23"/>
+<use href="#ring" transform="rotate(87.1875) scale(0.993 1)" opacity="0.17"/>
+<use href="#ring" transform="rotate(90) scale(1.040 1)" opacity="0.14"/>
+<use href="#ring" transform="rotate(92.8125) scale(1.087 1)" opacity="0.14"/>
+<use href="#ring" transform="rotate(95.625) scale(1.132 1)" opacity="0.17"/>
+<use href="#ring" transform="rotate(98.4375) scale(1.173 1)" opacity="0.23"/>
+<use href="#ring" transform="rotate(101.25) scale(1.210 1)" opacity="0.31"/>
+<use href="#ring" transform="rotate(104.0625) scale(1.240 1)" opacity="0.41"/>
+<use href="#ring" transform="rotate(106.875) scale(1.262 1)" opacity="0.51"/>
+<use href="#ring" transform="rotate(109.6875) scale(1.275 1)" opacity="0.61"/>
+<use href="#ring" transform="rotate(112.5) scale(1.280 1)" opacity="0.70"/>
+<use href="#ring" transform="rotate(115.3125) scale(1.275 1)" opacity="0.78"/>
+<use href="#ring" transform="rotate(118.125) scale(1.262 1)" opacity="0.83"/>
+<use href="#ring" transform="rotate(120.9375) scale(1.240 1)" opacity="0.86"/>
+<use href="#ring" transform="rotate(123.75) scale(1.210 1)" opacity="0.85"/>
+<use href="#ring" transform="rotate(126.5625) scale(1.173 1)" opacity="0.82"/>
+<use href="#ring" transform="rotate(129.375) scale(1.132 1)" opacity="0.76"/>
+<use href="#ring" transform="rotate(132.1875) scale(1.087 1)" opacity="0.67"/>
+<use href="#ring" transform="rotate(135) scale(1.040 1)" opacity="0.58"/>
+<use href="#ring" transform="rotate(137.8125) scale(0.993 1)" opacity="0.47"/>
+<use href="#ring" transform="rotate(140.625) scale(0.948 1)" opacity="0.37"/>
+<use href="#ring" transform="rotate(143.4375) scale(0.907 1)" opacity="0.28"/>
+<use href="#ring" transform="rotate(146.25) scale(0.870 1)" opacity="0.21"/>
+<use href="#ring" transform="rotate(149.0625) scale(0.840 1)" opacity="0.16"/>
+<use href="#ring" transform="rotate(151.875) scale(0.818 1)" opacity="0.14"/>
+<use href="#ring" transform="rotate(154.6875) scale(0.805 1)" opacity="0.15"/>
+<use href="#ring" transform="rotate(157.5) scale(0.800 1)" opacity="0.19"/>
+<use href="#ring" transform="rotate(160.3125) scale(0.805 1)" opacity="0.25"/>
+<use href="#ring" transform="rotate(163.125) scale(0.818 1)" opacity="0.34"/>
+<use href="#ring" transform="rotate(165.9375) scale(0.840 1)" opacity="0.44"/>
+<use href="#ring" transform="rotate(168.75) scale(0.870 1)" opacity="0.54"/>
+<use href="#ring" transform="rotate(171.5625) scale(0.907 1)" opacity="0.64"/>
+<use href="#ring" transform="rotate(174.375) scale(0.948 1)" opacity="0.73"/>
+<use href="#ring" transform="rotate(177.1875) scale(0.993 1)" opacity="0.80"/>
+</g><path d="M-164 81L162 -81" stroke="#aaa"/><use href="#spark" x="123" y="-62"/><circle r="4"><animateMotion path="M-164 81L162 -81Z" dur="9s" repeatCount="indefinite"/></circle></g></g></svg>
