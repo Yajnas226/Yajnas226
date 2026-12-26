@@ -20,9 +20,9 @@ h2{color:#00f5ff;margin-bottom:20px}
 .card{background:#0d1326cc;border:1px solid #1e293b;border-radius:16px;padding:22px;transition:transform .15s,border-color .3s}
 .card:hover{border-color:#a855f7}
 .tag{display:inline-block;border:1px solid #334155;border-radius:20px;padding:4px 14px;margin:4px}
-#game{position:relative;height:220px;overflow:hidden}
-#bug{position:absolute;border:0;padding:0;font-size:36px;left:45%;top:45%;transition:.3s}
-#bug:hover{background:none;box-shadow:none}
+
+
+
 .center{text-align:center}
 </style></head><body>
 <div id="gate"><h2>&gt; Visitor detected</h2><p>Run the test suite to open my profile.</p><div><button id="run">▶ Run tests</button></div><pre id="log"></pre></div>
@@ -51,7 +51,7 @@ h2{color:#00f5ff;margin-bottom:20px}
 <div class="card"><b>Training</b><p>Manual Testing &amp; QA Fundamentals (Jun – Sep 2026)<br>Networking Fundamentals (Dec 2025 – Apr 2026)</p></div><br>
 <div class="card"><b>Certifications</b><p>CCNA: Introduction to Networks (Feb 2026)<br>CCNA: Switching, Routing, and Wireless Essentials (Feb 2026)<br>CCNA: Enterprise Networking, Security, and Automation (Feb 2026)<br>Digital Skills Readiness Program (Nov 2026)</p></div></section>
 
-<section id="play" class="center"><h2>Catch the bug</h2><p>Bugs caught: <b id="score">0</b></p><div id="game" class="card"><button id="bug" aria-label="Catch bug">🐞</button></div></section>
+<section id="play" class="center" style="scroll-margin-top:45px"><h2>Cyber Dragon × Bug Hunter</h2><p>Catch 8 bugs, then hit the boss 3 times. Dodge pink shots.</p><p>Move your mouse, drag on the grid or use arrow keys.</p><br><b id="hud" aria-live="polite"></b><svg id="arena" tabindex="0" aria-label="Dragon game board" viewBox="0 0 720 390" style="display:block;margin:12px auto;width:100%;background:#070d21;border:1px solid #7750ef;border-radius:16px;touch-action:pan-y"><defs><pattern id="cells" width="30" height="30" patternUnits="userSpaceOnUse"><rect x="3" y="3" width="24" height="24" rx="5" fill="#151f40"/></pattern><g id="drake"><g fill="#12264b" stroke="#61fff6" stroke-width="2" stroke-linejoin="round"><path d="M-8 -10L-32 -22 -18 -5 -24 0 -18 5 -32 22 -8 10 6 11 22 5 22 -5 6 -11Z"/><path fill="#7661de" d="M-22 -12L2 -5 11 0 2 5 -22 12 -7 0Z"/><path fill="white" d="M-3 -9L12 -5 2 -4ZM-3 9L12 5 2 4Z"/></g></g><g id="pest"><g fill="#ff4986" stroke="#ff78a2" stroke-width="2"><path d="M-10 -10L10 10M10 -10L-10 10M-12 0H12"/><rect x="-7" y="-8" width="14" height="17" rx="5"/><path stroke="#351137" d="M0 9V0M-5 -3H5"/></g></g></defs><rect width="720" height="390" fill="url(#cells)"/><g id="scene"></g></svg><button id="launch">Start hunt</button><button id="pauseGame" disabled>Pause</button></section>
 
 <section id="contact" class="center"><h2>Let’s connect</h2>
 <a class="btn" href="mailto:vivind226@gmail.com">Email</a><a class="btn" href="https://linkedin.com/in/vivin-d-323b1127a">LinkedIn</a><a class="btn" href="https://github.com/Yajnas226">GitHub</a></section>
@@ -79,8 +79,28 @@ document.querySelectorAll('.grid .card').forEach(el=>{
   el.onmousemove=e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`perspective(600px) rotateY(${x*12}deg) rotateX(${-y*12}deg)`};
   el.onmouseleave=()=>el.style.transform='';
 });
-let n=0;
-$('bug').onclick=()=>{$('score').textContent=++n;$('bug').style.left=Math.random()*85+'%';$('bug').style.top=Math.random()*70+'%'};
+(()=>{
+const board=$('arena'),start=$('launch'),pause=$('pauseGame'),cyan='#42fff4',pink='#ff4986',purple='#975cff';
+let best=0;try{best=Number(localStorage.dragonBest)||0}catch{}
+let head,tail,goal,bug,hits,hp,shots,dust,timer,guard,active=false,keys={},angle,last=0,elapsed,score;
+const dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y),clamp=(v,max)=>Math.max(24,Math.min(max-24,v)),pos=p=>'translate('+p.x+' '+p.y+')';
+function spawn(){do{bug={x:45+30*Math.floor(Math.random()*22),y:45+30*Math.floor(Math.random()*11)}}while(dist(head,bug)<210)}
+function hud(msg=''){ $('hud').textContent=(msg||(hits<8?'BUGS '+hits+'/8':'BOSS '+(11-hits)+'/3'))+'  ·  HP '+hp+'  ·  SCORE '+score+'  ·  BEST '+best }
+function reset(){head={x:200,y:195};goal={...head};angle=0;tail=Array.from({length:13},(_,i)=>({x:188-i*12,y:195}));hits=score=elapsed=guard=0;hp=3;timer=.65;shots=[];dust=[];bug={x:555,y:195};hud();draw()}
+function draw(){const boss=hits>=8; $('scene').innerHTML='<use href="#pest" transform="'+pos(bug)+' scale('+(boss?2.7:1.45)+')"/>'+shots.map(p=>'<circle cx="'+p.x+'" cy="'+p.y+'" r="7" fill="'+pink+'" stroke="white"/>').join('')+tail.map((p,i)=>'<rect transform="'+pos(p)+' rotate(45)" x="-6" y="-6" width="12" height="12" rx="3" fill="'+(i<6?cyan:purple)+'" opacity="'+(1-i/tail.length*.8)+'"/>').join('')+'<use href="#drake" transform="'+pos(head)+' rotate('+angle+')" opacity="'+(guard>0?.55:1)+'" style="filter:drop-shadow(0 0 5px #28cddd)"/>'+dust.map(p=>'<rect transform="'+pos(p)+'" width="7" height="7" opacity="'+p.life*2+'" fill="'+p.color+'"/>').join('')}
+function finish(msg){active=false;board.style.touchAction='pan-y';pause.disabled=true;start.textContent='Play again';hud(msg)}
+function frame(now){if(!active)return;let dt=Math.min(.04,(now-last)/1000);last=now;elapsed+=dt;guard-=dt;
+let dx=+!!keys.ArrowRight-+!!keys.ArrowLeft,dy=+!!keys.ArrowDown-+!!keys.ArrowUp;if(dx||dy)goal={x:clamp(head.x+dx*20,720),y:clamp(head.y+dy*20,390)};
+let d=dist(head,goal);if(d>.1){angle=Math.atan2(goal.y-head.y,goal.x-head.x)*180/Math.PI;let f=Math.min(1,dt*310/d);head.x+=(goal.x-head.x)*f;head.y+=(goal.y-head.y)*f}
+tail.forEach((p,i)=>{let q=i?tail[i-1]:head,D=dist(p,q);if(D>12){p.x+=(q.x-p.x)*(1-12/D);p.y+=(q.y-p.y)*(1-12/D)}});
+if(hits>=8){timer-=dt;if(timer<=0){timer=.85;let a=Math.atan2(head.y-bug.y,head.x-bug.x);for(let k of [-.6,0,.6])shots.push({...bug,u:190*Math.cos(a+k),v:190*Math.sin(a+k)})}}
+for(let p of [...shots,...dust]){p.x+=p.u*dt;p.y+=p.v*dt;p.life-=dt}dust=dust.filter(p=>p.life>0);shots=shots.filter(p=>p.x>0&&p.x<720&&p.y>0&&p.y<390);if(guard<=0&&shots.some(p=>dist(p,head)<19)){hp--;guard=1;hud();if(!hp)return finish('SIGNAL LOST')}
+if(dist(head,bug)<(hits>=8?40:26)){for(let i=0;i<26;i++)dust.push({...bug,u:360*Math.random()-180,v:360*Math.random()-180,life:.5,color:[cyan,purple,pink][i%3]});tail.push({...tail[tail.length-1]});hits++;score+=hits<=8?100:250;if(hits===11)score+=Math.max(0,1000-Math.floor(elapsed*15))+hp*100;best=Math.max(best,score);try{localStorage.dragonBest=best}catch{}spawn();shots=[];timer=.65;hud();if(hits===11){bug.x=-100;draw();$('scene').innerHTML+='<text x="360" y="210" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="48" fill="#63fff3" stroke="#071326" stroke-width="2">SYSTEM SECURED</text>';return finish('SYSTEM SECURED')}}draw();requestAnimationFrame(frame)}
+function resume(){active=true;last=performance.now();board.style.touchAction='none';pause.disabled=false;pause.textContent='Pause';board.focus({preventScroll:true});hud();requestAnimationFrame(frame)}
+start.onclick=()=>{let running=active;reset();start.textContent='Restart';if(!running)resume();else board.focus()};pause.onclick=()=>{if(!active)return resume();active=false;keys={};pause.textContent='Resume';board.style.touchAction='pan-y';hud('PAUSED')};
+board.onpointerdown=board.onpointermove=e=>{if(!active)return;let r=board.getBoundingClientRect();goal={x:clamp((e.clientX-r.left)*720/r.width,720),y:clamp((e.clientY-r.top)*390/r.height,390)}};
+board.onkeydown=e=>{if(active&&e.key.startsWith('Arrow')){e.preventDefault();keys[e.key]=true}};window.addEventListener('keyup',e=>delete keys[e.key]);window.addEventListener('blur',()=>{if(active)pause.click()});reset();if(location.hash==='#play'){$('gate').classList.add('off');$('play').scrollIntoView()}
+})();
 const cv=$('bg'),x=cv.getContext('2d'),m={x:-999,y:-999};
 let P=[];
 function size(){cv.width=innerWidth;cv.height=innerHeight;P=Array.from({length:Math.min(90,innerWidth/14)},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,a:Math.random()-.5,b:Math.random()-.5}))}
