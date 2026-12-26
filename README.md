@@ -10,7 +10,11 @@
 
 I’m a final-year IT student at **Karpagam College of Engineering, Coimbatore**. I like testing the moments where a user can get stuck. What happens when a verification code expires? Can someone watching a phone screen work out the PIN?
 
-I’m looking for **QA and IT internships or entry-level roles**. [Try the bug-catching game in my portfolio](https://yajnas226.github.io/Yajnas226/#play) or [see what I’m solving on LeetCode](https://leetcode.com/u/VIVIND226/).
+I’m looking for **QA and IT internships or entry-level roles**. [Play Cyber Dragon × Bug Hunter](https://yajnas226.github.io/Yajnas226/#play) or [see what I’m solving on LeetCode](https://leetcode.com/u/VIVIND226/).
+
+<a href="https://yajnas226.github.io/Yajnas226/#play"><img width="100%" src="./dragon.svg" alt="Play Cyber Dragon × Bug Hunter" /></a>
+
+**Mission** · Catch 8 bugs, dodge the pink shots and hit the boss 3 times. Use your mouse, arrow keys or touch.
 
 ## Selected work
 
