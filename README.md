@@ -1,10 +1,10 @@
-<p align="center"><img src="vivin-luxe.svg" alt="Vivin D" width="65%"></p>
-
 <div align="center">
-<a href="https://yajnas226.github.io/Yajnas226/"><img src="https://img.shields.io/badge/▶_INTERACTIVE_PORTFOLIO-f5f5f5?style=for-the-badge" alt="▶ INTERACTIVE PORTFOLIO" /></a>
-<a href="https://www.linkedin.com/in/vivin-d-323b1127a/"><img src="https://img.shields.io/badge/LinkedIn-191919?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:vivind226@gmail.com"><img src="https://img.shields.io/badge/Email-191919?style=for-the-badge" alt="Email" /></a>
-<a href="https://leetcode.com/u/VIVIND226/"><img src="https://img.shields.io/badge/LeetCode-191919?style=for-the-badge" alt="LeetCode" /></a>
+<a href="https://yajnas226.github.io/Yajnas226/"><img src="./monochrome.svg?v=dune" width="100%" alt="Vivin D · Software testing and networking · Open to QA and IT roles" /></a>
+<br/><br/>
+<a href="https://yajnas226.github.io/Yajnas226/"><img src="https://img.shields.io/badge/▶_INTERACTIVE_PORTFOLIO-ffc978?style=for-the-badge" alt="▶ INTERACTIVE PORTFOLIO" /></a>
+<a href="https://www.linkedin.com/in/vivin-d-323b1127a/"><img src="https://img.shields.io/badge/LinkedIn-41230f?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:vivind226@gmail.com"><img src="https://img.shields.io/badge/Email-41230f?style=for-the-badge" alt="Email" /></a>
+<a href="https://leetcode.com/u/VIVIND226/"><img src="https://img.shields.io/badge/LeetCode-41230f?style=for-the-badge" alt="LeetCode" /></a>
 </div>
 
 ## `01`　Hi, I’m Vivin
@@ -13,7 +13,7 @@ I’m a final-year IT student at **Karpagam College of Engineering, Coimbatore**
 
 I’m looking for **QA and IT internships or entry-level roles**. [Play Cyber Dragon × Bug Hunter](https://yajnas226.github.io/Yajnas226/#play) or [see what I’m solving on LeetCode](https://leetcode.com/u/VIVIND226/).
 
-<a href="https://yajnas226.github.io/Yajnas226/#play"><img width="100%" src="./silver-dragon.svg" alt="Play Cyber Dragon × Bug Hunter" /></a>
+<a href="https://yajnas226.github.io/Yajnas226/#play"><img width="100%" src="./silver-dragon.svg?v=dune" alt="Play Cyber Dragon × Bug Hunter" /></a>
 
 **Mission** · Catch 8 bugs, dodge the bright shots and hit the boss 3 times. Use your mouse, arrow keys or touch.
 
@@ -47,7 +47,7 @@ I’m looking for **QA and IT internships or entry-level roles**. [Play Cyber Dr
 
 ## `03`　How I test
 
-<img src="./silver-flow.svg" width="100%" alt="Plan → Design → Execute → Report → Retest" />
+<img src="./silver-flow.svg?v=dune" width="100%" alt="Plan → Design → Execute → Report → Retest" />
 
 | Area | Skills and tools |
 | --- | --- |
@@ -78,7 +78,7 @@ As **Treasurer** during my diploma, I managed budgets and coordinated events wit
 
 ## `06`　GitHub activity
 
-<img width="100%" src="https://raw.githubusercontent.com/Yajnas226/Yajnas226/output/mono-snake.svg" alt="Silver contribution dragon tracing my GitHub activity" />
+<img width="100%" src="https://raw.githubusercontent.com/Yajnas226/Yajnas226/output/mono-snake.svg?v=dune" alt="Gold contribution dragon tracing my GitHub activity" />
 
 <h3 align="center">Have a QA or IT opportunity?</h3>
 <p align="center"><a href="mailto:vivind226@gmail.com">vivind226@gmail.com</a>　·　<a href="https://www.linkedin.com/in/vivin-d-323b1127a/">LinkedIn</a>　·　<a href="https://yajnas226.github.io/Yajnas226/">Portfolio ↗</a></p>
