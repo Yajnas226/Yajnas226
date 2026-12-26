@@ -1,6 +1,6 @@
+<p align="center"><img src="vivin-luxe.svg" alt="Vivin D" width="65%"></p>
+
 <div align="center">
-<a href="https://yajnas226.github.io/Yajnas226/"><img src="./monochrome.svg?v=luxe" width="100%" alt="Vivin D · Software testing and networking · Open to QA and IT roles" /></a>
-<br/><br/>
 <a href="https://yajnas226.github.io/Yajnas226/"><img src="https://img.shields.io/badge/▶_INTERACTIVE_PORTFOLIO-f5f5f5?style=for-the-badge" alt="▶ INTERACTIVE PORTFOLIO" /></a>
 <a href="https://www.linkedin.com/in/vivin-d-323b1127a/"><img src="https://img.shields.io/badge/LinkedIn-191919?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:vivind226@gmail.com"><img src="https://img.shields.io/badge/Email-191919?style=for-the-badge" alt="Email" /></a>
