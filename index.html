@@ -3,37 +3,38 @@
 <style>
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{background:#05070f;color:#e2e8f0;font-family:Segoe UI,system-ui,sans-serif;line-height:1.6}
+body{background:#070707;color:#f0f0f0;font-family:Segoe UI,system-ui,sans-serif;line-height:1.6}
 canvas{position:fixed;inset:0;z-index:-1}
-#gate{position:fixed;inset:0;background:#05070f;z-index:9;display:grid;place-content:center;text-align:center;padding:20px;transition:.8s}
+#gate{position:fixed;inset:0;background:#070707;z-index:9;display:grid;place-content:center;text-align:center;padding:20px;transition:.8s}
 #gate.off{opacity:0;visibility:hidden}
-button,.btn{background:none;border:2px solid #00f5ff;color:#00f5ff;padding:12px 28px;border-radius:40px;font:600 16px inherit;cursor:pointer;text-decoration:none;display:inline-block;margin:6px}
-button:hover,.btn:hover{background:#00f5ff;color:#05070f;box-shadow:0 0 30px #00f5ff}
+button,.btn{background:none;border:2px solid #ffffff;color:#ffffff;padding:12px 28px;border-radius:40px;font:600 16px inherit;cursor:pointer;text-decoration:none;display:inline-block;margin:6px}
+button:hover,.btn:hover{background:#ffffff;color:#070707;box-shadow:0 0 30px #ffffff}
 nav{position:sticky;top:0;background:#05070fdd;text-align:center;padding:12px;z-index:2}
-nav a{color:#94a3b8;margin:0 10px;text-decoration:none}
+nav a{color:#b8b8b8;margin:0 10px;text-decoration:none}
 section{max-width:900px;margin:auto;padding:70px 20px;opacity:0;transform:translateY(40px);transition:.8s}
 section.in{opacity:1;transform:none}
-h1{font-size:clamp(48px,12vw,110px);background:linear-gradient(90deg,#00f5ff,#a855f7,#00f5ff);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:g 4s linear infinite}
+h1{font-size:clamp(48px,12vw,110px);background:linear-gradient(90deg,#ffffff,#f7f7f7,#ffffff);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:g 4s linear infinite}
 @keyframes g{to{background-position:200%}}
-h2{color:#00f5ff;margin-bottom:20px}
+h2{color:#ffffff;margin-bottom:20px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
-.card{background:#0d1326cc;border:1px solid #1e293b;border-radius:16px;padding:22px;transition:transform .15s,border-color .3s}
-.card:hover{border-color:#a855f7}
-.tag{display:inline-block;border:1px solid #334155;border-radius:20px;padding:4px 14px;margin:4px}
+.card{background:#0d1326cc;border:1px solid #1c1c1c;border-radius:16px;padding:22px;transition:transform .15s,border-color .3s}
+.card:hover{border-color:#f7f7f7}
+.tag{display:inline-block;border:1px solid #555555;border-radius:20px;padding:4px 14px;margin:4px}
 
 
 
 .center{text-align:center}
-</style></head><body>
-<div id="gate"><h2>&gt; Visitor detected</h2><p>Run the test suite to open my profile.</p><div><button id="run">▶ Run tests</button></div><pre id="log"></pre></div>
+
+body{background:#060606;color:#ccc;font:17px/1.65 'Segoe UI',sans-serif;counter-reset:chapter}#bg{opacity:.26}#gate{background:#060606;justify-items:center;width:100%;grid-template-columns:min(100%,1000px);overflow:auto}#gate img{width:100%;margin-bottom:24px}#gate h2{font:15px monospace;letter-spacing:3px;text-transform:uppercase;margin:0 0 8px}#gate p{margin-bottom:16px}#log{font-size:14px;color:#ccc}nav{display:flex;justify-content:center;flex-wrap:wrap;background:#080808ed;border-bottom:1px solid #333;backdrop-filter:blur(16px);gap:8px 24px}nav a{margin:0;color:#ddd;font:14px/2 monospace}nav a:hover{color:white;text-decoration:underline}section{max-width:1040px;padding:44px 20px;scroll-margin-top:84px}h1{animation:none;line-height:0}h1 img,section>img{width:100%;display:block}#type{margin:24px 0 12px;font-family:monospace}h2{color:white;letter-spacing:-.03em}section h2{display:flex;align-items:center;gap:16px;border-bottom:1px solid #383838;padding-bottom:14px;text-align:left}section h2:before{counter-increment:chapter;content:counter(chapter,decimal-leading-zero);font:700 16px monospace;background:white;color:black;padding:5px 9px;border-radius:4px;letter-spacing:0}button,.btn{border:1px solid #555;border-radius:7px;background:#101010;color:white;font:600 14px/1.5 monospace;letter-spacing:1px;text-transform:uppercase;padding:12px 20px}#run,#launch,.primary,button:hover,.btn:hover{background:#fafafa;color:#080808;box-shadow:none}#run:hover,#launch:hover,.primary:hover{box-shadow:0 0 26px #ffffff40}.card{background:linear-gradient(125deg,#191919,#0c0c0c);border-color:#393939;border-radius:12px;padding:25px}.card:hover{border-color:#ccc}.card h3,.card b{color:#fff}.card h3:before{content:'';display:block;width:54px;height:2px;background:#eee;margin:-25px 0 20px}.card i{display:block;font:13px monospace;text-transform:uppercase;margin:10px 0 16px;color:#aaa}#skills img{margin-bottom:22px}#arena{border-color:#555!important}#hud{font:16px monospace}#play{scroll-margin-top:80px!important}#contact{padding-bottom:85px}#contact img{margin:12px 0 32px}#projects a{color:white}#gate.off{pointer-events:none}@media(max-width:600px){nav{gap:3px 14px;padding:8px}nav a{font-size:12px}section{padding:27px 14px}body{font-size:16px}#gate{padding:10px}#gate p{font-size:14px}section h2{font-size:23px}.btn,button{font-size:12px;padding:11px 14px}}@media(prefers-reduced-motion:reduce){#bg{display:none}section,.card{transition:none}}</style></head><body>
+<div id="gate"><img src="monochrome.svg" alt="Vivin D — Software Testing and Networking"><h2>Interactive portfolio</h2><p>Run the test suite to open my profile.</p><div><button id="run">▶ Run tests</button></div><pre id="log"></pre></div>
 <canvas id="bg"></canvas>
 <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#play">Play</a><a href="#contact">Contact</a></nav>
 
-<section class="center"><h1>VIVIN D</h1><p id="type" style="font-size:20px;min-height:32px"></p><a class="btn" href="#projects">See my work</a></section>
+<section class="center"><h1><img src="monochrome.svg" alt="Vivin D — Software Testing and Networking"></h1><p id="type" style="font-size:20px;min-height:32px"></p><a class="btn primary" href="#projects">See my work</a><a class="btn" href="#play">Play Bug Hunter</a></section>
 
 <section id="about"><h2>About</h2><p>I am a final-year B.Tech Information Technology student at Karpagam College of Engineering, Coimbatore. I focus on software testing, with a working knowledge of networking and databases. During my diploma I served as Treasurer, managing budgets and coordinating events. I am open to QA and IT internships and roles.</p></section>
 
-<section id="skills"><h2>Skills</h2><div class="grid">
+<section id="skills"><h2>How I test</h2><img src="silver-flow.svg" alt="Plan, Design, Execute, Report, Retest"><div class="grid">
 <div class="card"><h3>Testing</h3><p>SDLC, STLC, Manual, Functional, Regression, Test Case Design, Bug Tracking</p></div>
 <div class="card"><h3>Programming</h3><p>Python, Java, SQL, HTML5, Selenium, Regex</p></div>
 <div class="card"><h3>Tools</h3><p>Oracle, MySQL, VS Code, Android Studio, Cisco Packet Tracer</p></div>
@@ -42,8 +43,8 @@ h2{color:#00f5ff;margin-bottom:20px}
 </div></section>
 
 <section id="projects"><h2>Projects</h2><div class="grid">
-<div class="card"><h3>🔐 Haptic PIN Android Auth</h3><p><i>Aug – Dec 2025 · Published in IJCRT</i></p><p>PIN input with randomized haptic feedback to prevent shoulder-surfing. Tested OTP registration and login flows, including edge cases, with SQLite storage.</p></div>
-<div class="card"><h3>🐞 E-Commerce Test Suite</h3><p><i>Jun – Jul 2026</i></p><p>Test case sheets for functional and UI flows, bug reports with severity and reproduction steps, and regex validation of email, phone and PAN/ID fields.</p></div>
+<div class="card"><h3><a href="https://github.com/Yajnas226/SECURITY-APPLICATION-USING-HAPTIC-PIN-AND-HRNG-ALGORITHM-FOR-ANDROID-APPLICATION">Haptic PIN for Android ↗</a></h3><p><i>Aug – Dec 2025 · Published in IJCRT</i></p><p>PIN input with randomized haptic feedback to prevent shoulder-surfing. Tested OTP registration and login flows, including edge cases, with SQLite storage.</p></div>
+<div class="card"><h3>E-Commerce Test Suite</h3><p><i>Jun – Jul 2026</i></p><p>Test case sheets for functional and UI flows, bug reports with severity and reproduction steps, and regex validation of email, phone and PAN/ID fields.</p></div>
 </div></section>
 
 <section id="journey"><h2>Journey</h2>
@@ -51,9 +52,9 @@ h2{color:#00f5ff;margin-bottom:20px}
 <div class="card"><b>Training</b><p>Manual Testing &amp; QA Fundamentals (Jun – Sep 2026)<br>Networking Fundamentals (Dec 2025 – Apr 2026)</p></div><br>
 <div class="card"><b>Certifications</b><p>CCNA: Introduction to Networks (Feb 2026)<br>CCNA: Switching, Routing, and Wireless Essentials (Feb 2026)<br>CCNA: Enterprise Networking, Security, and Automation (Feb 2026)<br>Digital Skills Readiness Program (Nov 2026)</p></div></section>
 
-<section id="play" class="center" style="scroll-margin-top:45px"><h2>Cyber Dragon × Bug Hunter</h2><p>Catch 8 bugs, then hit the boss 3 times. Dodge pink shots.</p><p>Move your mouse, drag on the grid or use arrow keys.</p><br><b id="hud" aria-live="polite"></b><svg id="arena" tabindex="0" aria-label="Dragon game board" viewBox="0 0 720 390" style="display:block;margin:12px auto;width:100%;background:#070d21;border:1px solid #7750ef;border-radius:16px;touch-action:pan-y"><defs><pattern id="cells" width="30" height="30" patternUnits="userSpaceOnUse"><rect x="3" y="3" width="24" height="24" rx="5" fill="#151f40"/></pattern><g id="drake"><g fill="#12264b" stroke="#61fff6" stroke-width="2" stroke-linejoin="round"><path d="M-8 -10L-32 -22 -18 -5 -24 0 -18 5 -32 22 -8 10 6 11 22 5 22 -5 6 -11Z"/><path fill="#7661de" d="M-22 -12L2 -5 11 0 2 5 -22 12 -7 0Z"/><path fill="white" d="M-3 -9L12 -5 2 -4ZM-3 9L12 5 2 4Z"/></g></g><g id="pest"><g fill="#ff4986" stroke="#ff78a2" stroke-width="2"><path d="M-10 -10L10 10M10 -10L-10 10M-12 0H12"/><rect x="-7" y="-8" width="14" height="17" rx="5"/><path stroke="#351137" d="M0 9V0M-5 -3H5"/></g></g></defs><rect width="720" height="390" fill="url(#cells)"/><g id="scene"></g></svg><button id="launch">Start hunt</button><button id="pauseGame" disabled>Pause</button></section>
+<section id="play" class="center" style="scroll-margin-top:45px"><h2>Cyber Dragon × Bug Hunter</h2><p>Catch 8 bugs, then hit the boss 3 times. Dodge bright shots.</p><p>Move your mouse, drag on the grid or use arrow keys.</p><br><b id="hud" aria-live="polite"></b><svg id="arena" tabindex="0" aria-label="Dragon game board" viewBox="0 0 720 390" style="display:block;margin:12px auto;width:100%;background:#101010;border:1px solid #efefef;border-radius:16px;touch-action:pan-y"><defs><pattern id="cells" width="30" height="30" patternUnits="userSpaceOnUse"><rect x="3" y="3" width="24" height="24" rx="5" fill="#1f1f1f"/></pattern><g id="drake"><g fill="#242424" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"><path d="M-8 -10L-32 -22 -18 -5 -24 0 -18 5 -32 22 -8 10 6 11 22 5 22 -5 6 -11Z"/><path fill="#dedede" d="M-22 -12L2 -5 11 0 2 5 -22 12 -7 0Z"/><path fill="white" d="M-3 -9L12 -5 2 -4ZM-3 9L12 5 2 4Z"/></g></g><g id="pest"><g fill="#ffffff" stroke="#ffffff" stroke-width="2"><path d="M-10 -10L10 10M10 -10L-10 10M-12 0H12"/><rect x="-7" y="-8" width="14" height="17" rx="5"/><path stroke="#1a1a1a" d="M0 9V0M-5 -3H5"/></g></g></defs><rect width="720" height="390" fill="url(#cells)"/><g id="scene"></g></svg><button id="launch">Start hunt</button><button id="pauseGame" disabled>Pause</button></section>
 
-<section id="contact" class="center"><h2>Let’s connect</h2>
+<section id="contact" class="center"><h2>GitHub activity</h2><img src="https://raw.githubusercontent.com/Yajnas226/Yajnas226/output/mono-snake.svg" alt="Contribution dragon"><h2>Let’s connect</h2><a class="btn" href="https://leetcode.com/u/VIVIND226/">LeetCode</a>
 <a class="btn" href="mailto:vivind226@gmail.com">Email</a><a class="btn" href="https://linkedin.com/in/vivin-d-323b1127a">LinkedIn</a><a class="btn" href="https://github.com/Yajnas226">GitHub</a></section>
 
 <script>
@@ -80,14 +81,14 @@ document.querySelectorAll('.grid .card').forEach(el=>{
   el.onmouseleave=()=>el.style.transform='';
 });
 (()=>{
-const board=$('arena'),start=$('launch'),pause=$('pauseGame'),cyan='#42fff4',pink='#ff4986',purple='#975cff';
+const board=$('arena'),start=$('launch'),pause=$('pauseGame'),cyan='#ffffff',pink='#ffffff',purple='#ffffff';
 let best=0;try{best=Number(localStorage.dragonBest)||0}catch{}
 let head,tail,goal,bug,hits,hp,shots,dust,timer,guard,active=false,keys={},angle,last=0,elapsed,score;
 const dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y),clamp=(v,max)=>Math.max(24,Math.min(max-24,v)),pos=p=>'translate('+p.x+' '+p.y+')';
 function spawn(){do{bug={x:45+30*Math.floor(Math.random()*22),y:45+30*Math.floor(Math.random()*11)}}while(dist(head,bug)<210)}
 function hud(msg=''){ $('hud').textContent=(msg||(hits<8?'BUGS '+hits+'/8':'BOSS '+(11-hits)+'/3'))+'  ·  HP '+hp+'  ·  SCORE '+score+'  ·  BEST '+best }
 function reset(){head={x:200,y:195};goal={...head};angle=0;tail=Array.from({length:13},(_,i)=>({x:188-i*12,y:195}));hits=score=elapsed=guard=0;hp=3;timer=.65;shots=[];dust=[];bug={x:555,y:195};hud();draw()}
-function draw(){const boss=hits>=8; $('scene').innerHTML='<use href="#pest" transform="'+pos(bug)+' scale('+(boss?2.7:1.45)+')"/>'+shots.map(p=>'<circle cx="'+p.x+'" cy="'+p.y+'" r="7" fill="'+pink+'" stroke="white"/>').join('')+tail.map((p,i)=>'<rect transform="'+pos(p)+' rotate(45)" x="-6" y="-6" width="12" height="12" rx="3" fill="'+(i<6?cyan:purple)+'" opacity="'+(1-i/tail.length*.8)+'"/>').join('')+'<use href="#drake" transform="'+pos(head)+' rotate('+angle+')" opacity="'+(guard>0?.55:1)+'" style="filter:drop-shadow(0 0 5px #28cddd)"/>'+dust.map(p=>'<rect transform="'+pos(p)+'" width="7" height="7" opacity="'+p.life*2+'" fill="'+p.color+'"/>').join('')}
+function draw(){const boss=hits>=8; $('scene').innerHTML='<use href="#pest" transform="'+pos(bug)+' scale('+(boss?2.7:1.45)+')"/>'+shots.map(p=>'<circle cx="'+p.x+'" cy="'+p.y+'" r="7" fill="black" stroke="white" stroke-width="3"/>').join('')+tail.map((p,i)=>'<rect transform="'+pos(p)+' rotate(45)" x="-6" y="-6" width="12" height="12" rx="3" fill="'+(i<6?cyan:purple)+'" opacity="'+(1-i/tail.length*.8)+'"/>').join('')+'<use href="#drake" transform="'+pos(head)+' rotate('+angle+')" opacity="'+(guard>0?.55:1)+'" style="filter:drop-shadow(0 0 5px #dddddd)"/>'+dust.map(p=>'<rect transform="'+pos(p)+'" width="7" height="7" opacity="'+p.life*2+'" fill="'+p.color+'"/>').join('')}
 function finish(msg){active=false;board.style.touchAction='pan-y';pause.disabled=true;start.textContent='Play again';hud(msg)}
 function frame(now){if(!active)return;let dt=Math.min(.04,(now-last)/1000);last=now;elapsed+=dt;guard-=dt;
 let dx=+!!keys.ArrowRight-+!!keys.ArrowLeft,dy=+!!keys.ArrowDown-+!!keys.ArrowUp;if(dx||dy)goal={x:clamp(head.x+dx*20,720),y:clamp(head.y+dy*20,390)};
@@ -95,7 +96,7 @@ let d=dist(head,goal);if(d>.1){angle=Math.atan2(goal.y-head.y,goal.x-head.x)*180
 tail.forEach((p,i)=>{let q=i?tail[i-1]:head,D=dist(p,q);if(D>12){p.x+=(q.x-p.x)*(1-12/D);p.y+=(q.y-p.y)*(1-12/D)}});
 if(hits>=8){timer-=dt;if(timer<=0){timer=.85;let a=Math.atan2(head.y-bug.y,head.x-bug.x);for(let k of [-.6,0,.6])shots.push({...bug,u:190*Math.cos(a+k),v:190*Math.sin(a+k)})}}
 for(let p of [...shots,...dust]){p.x+=p.u*dt;p.y+=p.v*dt;p.life-=dt}dust=dust.filter(p=>p.life>0);shots=shots.filter(p=>p.x>0&&p.x<720&&p.y>0&&p.y<390);if(guard<=0&&shots.some(p=>dist(p,head)<19)){hp--;guard=1;hud();if(!hp)return finish('SIGNAL LOST')}
-if(dist(head,bug)<(hits>=8?40:26)){for(let i=0;i<26;i++)dust.push({...bug,u:360*Math.random()-180,v:360*Math.random()-180,life:.5,color:[cyan,purple,pink][i%3]});tail.push({...tail[tail.length-1]});hits++;score+=hits<=8?100:250;if(hits===11)score+=Math.max(0,1000-Math.floor(elapsed*15))+hp*100;best=Math.max(best,score);try{localStorage.dragonBest=best}catch{}spawn();shots=[];timer=.65;hud();if(hits===11){bug.x=-100;draw();$('scene').innerHTML+='<text x="360" y="210" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="48" fill="#63fff3" stroke="#071326" stroke-width="2">SYSTEM SECURED</text>';return finish('SYSTEM SECURED')}}draw();requestAnimationFrame(frame)}
+if(dist(head,bug)<(hits>=8?40:26)){for(let i=0;i<26;i++)dust.push({...bug,u:360*Math.random()-180,v:360*Math.random()-180,life:.5,color:[cyan,purple,pink][i%3]});tail.push({...tail[tail.length-1]});hits++;score+=hits<=8?100:250;if(hits===11)score+=Math.max(0,1000-Math.floor(elapsed*15))+hp*100;best=Math.max(best,score);try{localStorage.dragonBest=best}catch{}spawn();shots=[];timer=.65;hud();if(hits===11){bug.x=-100;draw();$('scene').innerHTML+='<text x="360" y="210" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="48" fill="#ffffff" stroke="#121212" stroke-width="2">SYSTEM SECURED</text>';return finish('SYSTEM SECURED')}}draw();requestAnimationFrame(frame)}
 function resume(){active=true;last=performance.now();board.style.touchAction='none';pause.disabled=false;pause.textContent='Pause';board.focus({preventScroll:true});hud();requestAnimationFrame(frame)}
 start.onclick=()=>{let running=active;reset();start.textContent='Restart';if(!running)resume();else board.focus()};pause.onclick=()=>{if(!active)return resume();active=false;keys={};pause.textContent='Resume';board.style.touchAction='pan-y';hud('PAUSED')};
 board.onpointerdown=board.onpointermove=e=>{if(!active)return;let r=board.getBoundingClientRect();goal={x:clamp((e.clientX-r.left)*720/r.width,720),y:clamp((e.clientY-r.top)*390/r.height,390)}};
@@ -111,8 +112,8 @@ size();
   x.clearRect(0,0,cv.width,cv.height);
   P.forEach((p,i)=>{
     p.x=(p.x+p.a+cv.width)%cv.width;p.y=(p.y+p.b+cv.height)%cv.height;
-    x.fillStyle='#00f5ff';x.fillRect(p.x,p.y,2,2);
-    [...P.slice(i+1),m].forEach(q=>{const d=Math.hypot(p.x-q.x,p.y-q.y);if(d<120){x.strokeStyle=`rgba(168,85,247,${1-d/120})`;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}});
+    x.fillStyle='#ffffff';x.fillRect(p.x,p.y,2,2);
+    [...P.slice(i+1),m].forEach(q=>{const d=Math.hypot(p.x-q.x,p.y-q.y);if(d<120){x.strokeStyle=`rgba(190,190,190,${1-d/120})`;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}});
   });
   requestAnimationFrame(draw);
 })();
