@@ -45,6 +45,7 @@ jobs:
               head = '''<g class="s s0"><g filter="url(#halo)"><path d="M-3 -3L5 1H11L19 -3 16 9 12 16H4L0 9Z" fill="#062338" stroke="#62fff5" stroke-width="1.6"/><path d="M1 4L7 7 4 9ZM15 4L9 7 12 9Z" fill="#fff"/><path d="M8 13V18L5 21M8 18L11 21" stroke="#ff5da2" fill="none"><animate attributeName="opacity" values="0;1;0" dur=".6s" repeatCount="indefinite"/></path></g></g>'''
               s = re.sub(r'<rect class="s s\d+"[^>]*/>', '', s)
               p.write_text(s.replace('</svg>', '<g filter="url(#halo)">'+tail+'</g>'+head+'</svg>'))
+          Path('dist/neon-dragon.svg').write_text(p.read_text())
           PY
 
       - name: Push snake SVGs to the output branch
