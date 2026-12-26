@@ -53,11 +53,6 @@ jobs:
               if v in ('060e22','170e30','062338'): level = 12
               return '#' + format(level,'02x') * 3
           Path('dist/mono-snake.svg').write_text(re.sub(r'#[a-fA-F0-9]{6}\b', silver, mono))
-          target = Path('dist/mono-snake.svg')
-          def amber(m):
-              v=int(m.group()[1:3],16)
-              return next(c for limit,c in [(20,'#100b09'),(55,'#40251c'),(125,'#93451c'),(180,'#d87d26'),(225,'#ffb74d'),(255,'#ffe1a3')] if v<=limit)
-          target.write_text(re.sub(r'#[a-fA-F0-9]{6}\b', amber, target.read_text()))
           PY
 
       - name: Push snake SVGs to the output branch
