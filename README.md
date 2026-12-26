@@ -78,7 +78,7 @@ As **Treasurer** during my diploma, I managed budgets and coordinated events wit
 
 ## `06`　GitHub activity
 
-<img width="100%" src="https://raw.githubusercontent.com/Yajnas226/Yajnas226/output/mono-snake.svg?v=dune" alt="Gold contribution dragon tracing my GitHub activity" />
+<img width="100%" src="https://raw.githubusercontent.com/Yajnas226/Yajnas226/output/desert-activity.svg" alt="Animated desert landscape showing my GitHub contributions" />
 
 <h3 align="center">Have a QA or IT opportunity?</h3>
 <p align="center"><a href="mailto:vivind226@gmail.com">vivind226@gmail.com</a>　·　<a href="https://www.linkedin.com/in/vivin-d-323b1127a/">LinkedIn</a>　·　<a href="https://yajnas226.github.io/Yajnas226/">Portfolio ↗</a></p>
