@@ -24,6 +24,29 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#00f5ff&color_dots=#0d1326,#3b0764,#7e22ce,#a855f7,#00f5ff
 
+      - name: Style the contribution trail and dragon head
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          p = Path('dist/github-snake-dark.svg')
+          s = p.read_text()
+          if '<rect class="s s0"' in s:
+              s = s.replace('#0d1326', '#152643').replace('#3b0764', '#6444c9').replace('#7e22ce', '#a477ff').replace('#a855f7', '#ff64be').replace('#00f5ff', '#ffd460')
+              frame = '''<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#060e22"/><stop offset="1" stop-color="#170e30"/></linearGradient><filter id="halo" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+              <rect x="-16" y="-32" width="880" height="192" rx="14" fill="url(#bg)"/>
+              <path d="M0 150H848" stroke="#283956" stroke-width="6"/>
+              <style>.c{stroke:#263654;stroke-width:.5px}.u{height:6px;y:147px;rx:3px}.s{fill:#4fffee}.c[class*="c c"]{filter:url(#halo)}</style>'''
+              s = s.replace('</style>', '</style>' + frame, 1)
+              tail = ''
+              for i in range(18, 0, -1):
+                  color = ['#54ffef', '#32caff', '#647aff', '#ad66ff', '#db78ff'][(i-1)//4]
+                  tail += f'<g class="s s0" style="animation-delay:{i*90}ms;opacity:{1-i*.046}"><rect x="-5" y="-5" width="10" height="10" rx="2" transform="translate(8 8) rotate(45) scale({1.35-i*.05})" style="fill:{color}"/></g>'
+              head = '''<g class="s s0"><g filter="url(#halo)"><path d="M-3 -3L5 1H11L19 -3 16 9 12 16H4L0 9Z" fill="#062338" stroke="#62fff5" stroke-width="1.6"/><path d="M1 4L7 7 4 9ZM15 4L9 7 12 9Z" fill="#fff"/><path d="M8 13V18L5 21M8 18L11 21" stroke="#ff5da2" fill="none"><animate attributeName="opacity" values="0;1;0" dur=".6s" repeatCount="indefinite"/></path></g></g>'''
+              s = re.sub(r'<rect class="s s\d+"[^>]*/>', '', s)
+              p.write_text(s.replace('</svg>', '<g filter="url(#halo)">'+tail+'</g>'+head+'</svg>'))
+          PY
+
       - name: Push snake SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
