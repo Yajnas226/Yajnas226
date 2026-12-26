@@ -1,36 +1,38 @@
 <div align="center">
-<a href="https://yajnas226.github.io/Yajnas226/"><img src="https://raw.githubusercontent.com/Yajnas226/Yajnas226/dc547c64fbb7085ecb9668df221615575d910ed1/signal.svg" width="100%" alt="Vivin D · Software testing and networking · Open to QA and IT roles" /></a>
+<a href="https://yajnas226.github.io/Yajnas226/"><img src="./monochrome.svg" width="100%" alt="Vivin D · Software testing and networking · Open to QA and IT roles" /></a>
 <br/><br/>
-<a href="https://yajnas226.github.io/Yajnas226/"><img src="https://img.shields.io/badge/▶_ENTER_INTERACTIVE_PORTFOLIO-00f5ff?style=for-the-badge&labelColor=05070f" alt="Enter interactive portfolio" /></a>
-<a href="https://www.linkedin.com/in/vivin-d-323b1127a/"><img src="https://img.shields.io/badge/LinkedIn-263965?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:vivind226@gmail.com"><img src="https://img.shields.io/badge/Email-7044B6?style=for-the-badge" alt="Email Vivin" /></a>
+<a href="https://yajnas226.github.io/Yajnas226/"><img src="https://img.shields.io/badge/▶_INTERACTIVE_PORTFOLIO-f5f5f5?style=for-the-badge" alt="▶ INTERACTIVE PORTFOLIO" /></a>
+<a href="https://www.linkedin.com/in/vivin-d-323b1127a/"><img src="https://img.shields.io/badge/LinkedIn-191919?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:vivind226@gmail.com"><img src="https://img.shields.io/badge/Email-191919?style=for-the-badge" alt="Email" /></a>
+<a href="https://leetcode.com/u/VIVIND226/"><img src="https://img.shields.io/badge/LeetCode-191919?style=for-the-badge" alt="LeetCode" /></a>
 </div>
 
-## Hi, I’m Vivin
+## `01`　Hi, I’m Vivin
 
 I’m a final-year IT student at **Karpagam College of Engineering, Coimbatore**. I like testing the moments where a user can get stuck. What happens when a verification code expires? Can someone watching a phone screen work out the PIN?
 
 I’m looking for **QA and IT internships or entry-level roles**. [Play Cyber Dragon × Bug Hunter](https://yajnas226.github.io/Yajnas226/#play) or [see what I’m solving on LeetCode](https://leetcode.com/u/VIVIND226/).
 
-<a href="https://yajnas226.github.io/Yajnas226/#play"><img width="100%" src="./dragon.svg" alt="Play Cyber Dragon × Bug Hunter" /></a>
+<a href="https://yajnas226.github.io/Yajnas226/#play"><img width="100%" src="./silver-dragon.svg" alt="Play Cyber Dragon × Bug Hunter" /></a>
 
-**Mission** · Catch 8 bugs, dodge the pink shots and hit the boss 3 times. Use your mouse, arrow keys or touch.
+**Mission** · Catch 8 bugs, dodge the bright shots and hit the boss 3 times. Use your mouse, arrow keys or touch.
 
-## Selected work
+## `02`　Selected work
 
-### [Haptic PIN authentication for Android ↗](https://github.com/Yajnas226/SECURITY-APPLICATION-USING-HAPTIC-PIN-AND-HRNG-ALGORITHM-FOR-ANDROID-APPLICATION)
-
-**Aug – Dec 2025** · Research published in **IJCRT**
-
-I built an Android app that pairs PIN entry with randomized vibrations to make the PIN harder to infer by watching the screen. I tested OTP registration, login edge cases and credential storage in SQLite.
-
-`Java` · Android SDK · Haptic API · Camera API · SQLite · HRNG
-
-### E-commerce testing and defect reports
-
-**Jun – Jul 2026** · Manual QA
-
-I wrote functional and UI test cases with steps, expected results, actual results and pass/fail status. I documented defects with reproduction steps, severity and priority, and used regular expressions to check email, phone and PAN/ID formats.
+<table><tr>
+<td width="50%" valign="top">
+<sub>AUG – DEC 2025　 /　 IJCRT</sub>
+<h3><a href="https://github.com/Yajnas226/SECURITY-APPLICATION-USING-HAPTIC-PIN-AND-HRNG-ALGORITHM-FOR-ANDROID-APPLICATION">Haptic PIN for Android ↗</a></h3>
+<p>I paired PIN entry with randomized vibrations to make the PIN harder to read over someone’s shoulder. I tested OTP registration, login edge cases and credential storage.</p>
+<p><code>Java</code> <code>Android SDK</code> <code>SQLite</code> <code>HRNG</code></p>
+<sub>Haptic API · Camera API · Research published in IJCRT</sub>
+</td>
+<td width="50%" valign="top">
+<sub>JUN – JUL 2026　 /　 MANUAL QA</sub>
+<h3>E-commerce QA</h3>
+<p>I wrote functional and UI test cases, compared expected and actual results, and documented defect severity, priority and reproduction steps. I checked email, phone and PAN/ID formats with regular expressions.</p>
+<p><code>Test design</code> <code>Bug reports</code> <code>Regex</code></p>
+</td></tr></table>
 
 <details>
 <summary><b>See a sample test case · Email validation</b></summary>
@@ -43,9 +45,9 @@ I wrote functional and UI test cases with steps, expected results, actual result
 
 </details>
 
-## How I test
+## `03`　How I test
 
-<img src="./pipeline.svg" width="100%" alt="Plan → Design → Execute → Report → Retest" />
+<img src="./silver-flow.svg" width="100%" alt="Plan → Design → Execute → Report → Retest" />
 
 | Area | Skills and tools |
 | --- | --- |
@@ -55,7 +57,7 @@ I wrote functional and UI test cases with steps, expected results, actual result
 | Networking | IPv4 and IPv6, subnetting, routing, switching, VLANs, Cisco Packet Tracer |
 | Development | Android Studio, VS Code, GitHub |
 
-## Training and credentials
+## `04`　Training and credentials
 
 - **Manual Testing & QA Fundamentals** · Jun – Sep 2026  
   Practiced writing test cases and following defects from initial report through retesting.
@@ -65,7 +67,7 @@ I wrote functional and UI test cases with steps, expected results, actual result
   Introduction to Networks · Switching, Routing, and Wireless Essentials · Enterprise Networking, Security, and Automation
 - **Digital Skills Readiness Program** · Nov 2026
 
-## Education and leadership
+## `05`　Education and leadership
 
 | Qualification | College in Coimbatore | Year | Result |
 | --- | --- | --- | --- |
@@ -74,8 +76,9 @@ I wrote functional and UI test cases with steps, expected results, actual result
 
 As **Treasurer** during my diploma, I managed budgets and coordinated events with my team.
 
-## GitHub activity
+## `06`　GitHub activity
 
-<img width="100%" src="https://raw.githubusercontent.com/Yajnas226/Yajnas226/output/neon-dragon.svg" alt="Neon contribution dragon tracing my GitHub activity" />
+<img width="100%" src="https://raw.githubusercontent.com/Yajnas226/Yajnas226/output/mono-snake.svg" alt="Silver contribution dragon tracing my GitHub activity" />
 
-<p align="center"><b>Have a QA or IT opportunity?</b> · <a href="mailto:vivind226@gmail.com">vivind226@gmail.com</a> · <a href="https://yajnas226.github.io/Yajnas226/">Portfolio ↗</a></p>
+<h3 align="center">Have a QA or IT opportunity?</h3>
+<p align="center"><a href="mailto:vivind226@gmail.com">vivind226@gmail.com</a>　·　<a href="https://www.linkedin.com/in/vivin-d-323b1127a/">LinkedIn</a>　·　<a href="https://yajnas226.github.io/Yajnas226/">Portfolio ↗</a></p>
